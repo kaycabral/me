@@ -1,4 +1,4 @@
-# Kay Cabral
+# Kayron Cabral
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue)](https://www.linkedin.com/in/kayroncabral/)
 
