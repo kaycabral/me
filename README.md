@@ -8,11 +8,10 @@ Olá! Sou Kayron Cabral, mas pode me chamar de Kay. Tenho mais de 10 anos de exp
 
 ## Projetos
 
-- [Gabar](https://gabar.com.br) é uma plataforma para candidatos a concursos públicos encontrarem vagas, acompanharem prazos e acessarem editais em um só lugar.
-- [Focusely](https://focusely.vercel.app) é um app fácil que te ajuda a usar a Técnica Pomodoro. Funciona nos navegadores para desktop e celular.
-- [Pricing](https://pricing-azure-nine.vercel.app/) é um app que te ajuda na precificação de produtos e serviços.
+- [Gabar](https://www.gabar.com.br/?utm_source=github&utm_medium=profile) é uma plataforma para candidatos a concursos públicos encontrarem vagas, acompanharem prazos e acessarem editais em um só lugar.
+- [Focusely](https://focusely.cbrl.dev/pt?utm_source=github&utm_medium=profile) é um app fácil que te ajuda a usar a Técnica Pomodoro. Funciona nos navegadores para desktop e celular.
 - [Tekoa](https://tekoa.vercel.app) te ajuda a vender ou alugar seu imóvel.
-- [Parlagram](https://parlagram.vercel.app) mostra os dados dos parlamentares e do portal da transparencia em forma de feed e rede social.
+- [Parlagram](https://parlagram.cbrl.dev/?utm_source=github&utm_medium=profile) mostra os dados dos parlamentares e do portal da transparencia em forma de feed e rede social.
 
 ## Contato
 
