@@ -8,9 +8,11 @@ Olá! Sou Kayron Cabral, mas pode me chamar de Kay. Tenho mais de 10 anos de exp
 
 ## Projetos
 
-- [Gabar](https://www.gabar.com.br/?utm_source=github&utm_medium=profile) é uma plataforma para candidatos a concursos públicos encontrarem vagas, acompanharem prazos e acessarem editais em um só lugar.
-- [Focusely](https://focusely.cbrl.dev/pt?utm_source=github&utm_medium=profile) é um app fácil que te ajuda a usar a Técnica Pomodoro. Funciona nos navegadores para desktop e celular.
-- [Imovil](https://imovil.cbrl.dev/imoveis?utm_source=github&utm_medium=profile) te ajuda a vender ou alugar seu imóvel.
+- [Fluxi](https://fluxi.cbrl.dev/?utm_source=github&utm_medium=profile) planeja o fluxo de caixa das suas finanças pessoais. Cadastre transações recorrentes, veja o saldo ao longo dos meses, acompanhe as contas a pagar e divida o orçamento em grupos.
+- [Gabar](https://www.gabar.com.br/?utm_source=github&utm_medium=profile) é uma plataforma inteligente de preparação para concursos públicos no Brasil.
+- [Oilio](https://www.oilio.com.br/?utm_source=github&utm_medium=profile) é gestão para serviço recorrente. Agenda, assinatura e comissão trabalham juntas num só lugar: você transforma o cliente avulso numa base que volta e paga todo mês.
+- [Imovil](https://imovil.cbrl.dev/imoveis?utm_source=github&utm_medium=profile) é uma plataforma para publicar imóveis para venda e aluguel.
+- [Focusely](https://focusely.cbrl.dev/pt?utm_source=github&utm_medium=profile) é um Pomodoro minimalista. Um cronômetro gentil para a atenção que você quer ter.
 
 ## Contato
 
