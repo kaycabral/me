@@ -4,7 +4,15 @@
 
 ## Sobre Mim
 
-Olá! Sou Kayron Cabral, mas pode me chamar de Kay. Tenho mais de 10 anos de experiência com desenvolvimento de software. Sendo mais de 3 anos dedicados a projetos utilizando JavaScript, React, Redux, Nodejs, GraphQL, Cypress, MongoDB, Docker, Kubernetes e GCP. Um grande entusiasta por tecnologia; apaixonado por empreendedorismo, aprendizado e resolver problemas; um amante de marcenaria. Buscando sempre o meu melhor lado como ser humano.
+Com mais de 12 anos de experiência, sou especialista na construção de ecossistemas resilientes, escaláveis e de alta performance. Minha expertise reside na stack JavaScript/TypeScript, utilizando React.js, Next.js e Node.js para transformar requisitos de negócio complexos em experiências de usuário fluidas. Capaz de trabalhar com orquestração de agentes de IA, workflows, experiencia com LLM e modelos multimodais, MCP, engenharia de contexto, conhecimento de RAG, bancos vetoriais e busca semântica.
+
+Tenho entregado impacto em diversos setores:
+- LawTech & Inovação: Na Inspira, meu rápido impacto técnico e contribuição estratégica resultaram em uma oferta de Equity no meu primeiro ano, refletindo meu alto nível de senso de dono e liderança na organização de engenharia.
+- FinTech & HealthTech: Desenvolvi plataformas de missão crítica para o Hospital Albert Einstein, Guiabolso (BV) e Pi Investimentos (Santander), focando em precisão de dados, segurança e escalabilidade.
+- Varejo & Mobilidade: Projetei sistemas core para o Grupo Boticário, Sephora e o Cartão TOP (Autopass), lidando com aplicações de alto tráfego que atendem milhões de usuários.
+- Empreendedorismo: Fundei um SaaS de PDV lucrativo, alcançando o break-even e garantindo uma parceria oficial com o iFood. Essa jornada refinou meu "Product Mindset", a habilidade de construir com foco nos objetivos de negócio e no sucesso do cliente.
+
+Ao longo da minha carreira, foquei em: Projetar sistemas robustos usando GraphQL/REST e SQL/NoSQL que suportam o crescimento sem comprometer a performance; Implementar culturas rigorosas de testes com Playwright e Cypress para garantir implementações de alta qualidade; Unir a lacuna entre engenharia e empreendedorismo para entregar soluções centradas no usuário que impulsionam o valor do negócio.
 
 ## Projetos
 
