@@ -24,4 +24,4 @@ Ao longo da minha carreira, foquei em: Projetar sistemas robustos usando GraphQL
 
 ## Contato
 
-Sinta-se à vontade para entrar em contato comigo pelo LinkedIn ou por e-mail: resultado_passeia0b@icloud.com (Sim este é meu email mesmo).
+Sinta-se à vontade para entrar em contato comigo pelo LinkedIn ou por e-mail: ola@cbrl.dev.
